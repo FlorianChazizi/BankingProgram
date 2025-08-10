@@ -34,7 +34,7 @@ public class Main {
                     balance += deposit();
                     break;
                 case 3:
-                    System.out.println("Withdraw bro.");
+                    balance -= withdraw(balance);
                     break;
                 case 4:
                     System.out.println("Exit bro.");
@@ -60,6 +60,21 @@ public class Main {
             return amount;
         }
     }
+    static double withdraw(double balance) {
+        double amount = 0;
+        
+        System.out.print("Enter the amount to withdraw: $");
+        amount = scanner.nextDouble();
 
+        if ( amount > balance ) {
+            System.out.println("Insufficient funds. Please enter a valid amount.");
+            return 0;   
+        } else if ( amount < 0 ) {
+            System.out.println("Invalid amount. Please enter a positive number.");
+            return 0;
+        } else {
+            return amount;
+        }
+    }
 
 }
