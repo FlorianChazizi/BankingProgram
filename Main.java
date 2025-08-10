@@ -28,7 +28,7 @@ public class Main {
             switch(input) {
                 case 1:
                     balance = displayBalance(balance);
-                    System.out.println("Balance: $" + balance);
+                    
                     break;
                 case 2:
                     balance += deposit();
@@ -46,8 +46,9 @@ public class Main {
     }
 
     static double displayBalance(double balance){
-        return balance;
-    }
+         System.out.println("Balance: $" + balance);   
+         return balance;
+     }
     static double deposit() {
         double amount = 0;
         System.out.print("Enter the amount to deposit: $");
